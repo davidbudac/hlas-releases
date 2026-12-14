@@ -6,6 +6,47 @@
         <description>Hlas app updates</description>
         <language>en</language>
         <item>
+            <title>Version 1.12.0</title>
+            <pubDate>Mon, 14 Dec 2026 08:56:15 +0000</pubDate>
+            <description>**Important: Hlas asks for its permissions again, once**
+
+Starting with this version, Hlas is signed with an Apple Developer ID and notarized by Apple, so a
+freshly downloaded copy opens without the "Open Anyway" step in System Settings. macOS treats the
+new signature as a different app, so after this update it asks once more for what you had already
+allowed:
+
+- **Microphone:** confirm the prompt the next time you dictate.
+- **Accessibility** (needed to paste into other apps): System Settings › Privacy &amp; Security ›
+  Accessibility may still show Hlas as switched on, but that entry belongs to the old version.
+  Select it, remove it with **–**, then add Hlas again or switch it on when Hlas asks.
+- **System Audio Recording:** confirm the prompt the next time you record a meeting.
+- **Input Monitoring:** only if you dictate with the Fn key; same steps as Accessibility.
+- **Meeting-notes API key:** macOS may ask whether Hlas can use it from your keychain; choose
+  **Always Allow**.
+
+Your settings, history, dictionary and downloaded models are unchanged.
+
+**Speech models**
+- **New engine: Cohere Transcribe 2.0 Nano.** Settings › Speech models has a fourth local engine,
+  running on the Neural Engine, for 14 languages: English, French, German, Spanish, Italian,
+  Portuguese, Dutch, Polish, Greek, Arabic, Japanese, Chinese, Vietnamese and Korean. Pick one of
+  them or let Cohere detect it. It leaves out "um", "uh" and stammered repeats as it transcribes,
+  works for meetings and speaker labels, and translates with Apple Translation on macOS 15 or
+  later. It does **not** support Czech, Slovak, Russian or other languages outside the 14: speech
+  in them comes out as wrong text, and Speech models warns when your language is one of them. It
+  has no live text while recording and no vocabulary hints (the dictionary still corrects its
+  output), and it is slower than Parakeet on long meetings. Download about 600 MB; Downloaded
+  models can fetch or delete it without switching engines.
+
+**Menu bar**
+- **Check for Updates** now sits right under **About Hlas** at the top of the right-click menu
+  instead of near the bottom.</description>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>1.12.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/davidbudac/hlas-releases/releases/download/v1.12.0/Hlas.dmg" type="application/octet-stream" sparkle:edSignature="uTiv5+Ozzma58gMsX8Ti1UzMiKpPDYKL+judjim4FlOVdY2fqWK7MdepgTz2K0jKMGqisHG3jxx6KDRVYrUXCw==" length="30224152" />
+        </item>
+        <item>
             <title>Version 1.11.2</title>
             <pubDate>Tue, 03 Nov 2026 10:25:40 +0000</pubDate>
             <description>
