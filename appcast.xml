@@ -6,6 +6,21 @@
         <description>Hlas app updates</description>
         <language>en</language>
         <item>
+            <title>Version 1.12.1</title>
+            <pubDate>Mon, 14 Dec 2026 10:15:59 +0000</pubDate>
+            <description>
+- **Menu bar** — Start dictation or record a meeting from the main panel. Adjust language, translation, text output and automatic pasting in place. History and Settings stay within reach while you record.
+- **Recording** — See microphone levels, elapsed time and the selected input together. When live text is enabled on a supported model, the transcript appears above Finish and Cancel.
+- **Dictation settings** — Find controls under Recording, Insertion, Feedback and Presets. Search opens the matching section, and Hlas remembers the last section you used.
+- **History** — Search and filter beside the open transcript in wide windows. Speaker names appear above each turn, and meeting notes and transcripts share one Export menu.
+
+Upgrading from 1.11.2 or earlier? Hlas switched to Developer ID signing in 1.12.0. You may need to grant permissions again. See the [1.12.0 upgrade instructions](https://github.com/davidbudac/hlas-releases/releases/tag/v1.12.0).</description>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>1.12.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/davidbudac/hlas-releases/releases/download/v1.12.1/Hlas.dmg" type="application/octet-stream" sparkle:edSignature="7BgBmKCEgkNZqe4LYbe7FeVEHsTaYG7QqCGI0kVDyf5180tFCNfcy/hINcog0DGN1UAaBFSCQVmfAshWTqFvCA==" length="30260074" />
+        </item>
+        <item>
             <title>Version 1.12.0</title>
             <pubDate>Mon, 14 Dec 2026 08:56:15 +0000</pubDate>
             <description>**Important: Hlas asks for its permissions again, once**
