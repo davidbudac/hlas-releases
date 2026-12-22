@@ -6,6 +6,18 @@
         <description>Hlas app updates</description>
         <language>en</language>
         <item>
+            <title>Version 1.12.2</title>
+            <pubDate>Tue, 22 Dec 2026 15:39:19 +0000</pubDate>
+            <description>&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Settings&lt;/strong&gt; — Fixed a crash that could happen when switching from Dictation, Text output or Meetings to another pane.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Upgrading from 1.11.2 or earlier? Hlas switched to Developer ID signing in 1.12.0. You may need to grant permissions again. See the &lt;a href="https://github.com/davidbudac/hlas-releases/releases/tag/v1.12.0"&gt;1.12.0 upgrade instructions&lt;/a&gt;.&lt;/p&gt;</description>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>1.12.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/davidbudac/hlas-releases/releases/download/v1.12.2/Hlas.dmg" type="application/octet-stream" sparkle:edSignature="XtXsRWsW3NPxf9DafkDQXt8NHwXGp77cK5hbY9onmaHwRU3zdn4rq3hWMjPwf81wK50JsLrZoSESPXHYjx2RCA==" length="30271925" />
+        </item>
+        <item>
             <title>Version 1.12.1</title>
             <pubDate>Mon, 14 Dec 2026 10:15:59 +0000</pubDate>
             <description>&lt;ul&gt;
