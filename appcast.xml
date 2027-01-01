@@ -6,6 +6,25 @@
         <description>Hlas app updates</description>
         <language>en</language>
         <item>
+            <title>Version 1.13.0</title>
+            <pubDate>Fri, 01 Jan 2027 12:51:19 +0000</pubDate>
+            <description>&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Meetings&lt;/strong&gt; — Hlas can now write meeting notes on your Mac: a summary, decisions, action items and open questions, with nothing from the meeting sent anywhere. It needs an Apple silicon Mac and a one-time 3.05 GB model download, which Hlas offers before it starts. This is the default if you haven't set up a notes server; if you have, your settings stay as they are. An hour-long meeting takes about five minutes on an M4, and the model uses 4–5 GB of memory while it writes; we have only tried it on a Mac with 24 GB. You can regenerate, edit and copy the notes. Check them against their source excerpts before you rely on them: the small model can list an out-of-date figure as decided, take a joke for a task, list a task twice or miss an open question. Live drafts during a meeting and the Ask tab still need a server.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Speech models&lt;/strong&gt; — Added TinyASR, a small local engine for Czech, Slovak, Polish, English, Russian and Ukrainian (about 70 MB). In our tests it made fewer mistakes than Parakeet in Czech; Parakeet stays the better choice for English. Pick your language, or let TinyASR detect it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Speech models&lt;/strong&gt; — Removed the Bark speech engine. If you were using it, Hlas switches to Parakeet and downloads it (about 600 MB) if it isn't on your Mac yet. Bark files already downloaded are no longer used; delete them under Settings › Speech models › Storage &amp;amp; memory.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;About&lt;/strong&gt; — Acknowledgements now opens inside Hlas and includes the full license texts of the open-source code Hlas uses. It used to open a web page most people couldn't see.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Setup&lt;/strong&gt; — Shorter for new users: the speech model downloads while you answer the permission steps, and you can skip the practice dictation.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Settings&lt;/strong&gt; — Speech models is now two pages, Engine &amp;amp; language and Storage &amp;amp; memory, and shows details only for the engine you use. Every page has the same card layout and shorter explanations.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Translation&lt;/strong&gt; — You can now choose English as the language to translate into; it was wrongly shown as unavailable. With Parakeet, Cohere and TinyASR, speech that is already in English is left as it is.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;History&lt;/strong&gt; — "Open History…" in Settings › Privacy &amp;amp; permissions did nothing when clicked. It opens History again.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Upgrading from 1.11.2 or earlier? Hlas switched to Developer ID signing in 1.12.0. You may need to grant permissions again. See the &lt;a href="https://github.com/davidbudac/hlas-releases/releases/tag/v1.12.0"&gt;1.12.0 upgrade instructions&lt;/a&gt;.&lt;/p&gt;</description>
+            <sparkle:version>39</sparkle:version>
+            <sparkle:shortVersionString>1.13.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/davidbudac/hlas-releases/releases/download/v1.13.0/Hlas.dmg" type="application/octet-stream" sparkle:edSignature="7U4YN6v0GSZZjuMFBmzb4EWreImXE/jy6el3KNpow7jDWyRNSsI0W3H7EGzTch4wjho3G1vwqrSv8KAhp6KJBw==" length="30219452" />
+        </item>
+        <item>
             <title>Version 1.12.2</title>
             <pubDate>Tue, 22 Dec 2026 15:39:19 +0000</pubDate>
             <description>&lt;ul&gt;
