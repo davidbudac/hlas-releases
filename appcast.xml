@@ -6,6 +6,20 @@
         <description>Hlas app updates</description>
         <language>en</language>
         <item>
+            <title>Version 1.14.0</title>
+            <pubDate>Fri, 01 Jan 2027 16:59:09 +0000</pubDate>
+            <description>&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Czech&lt;/strong&gt; — Hlas is now available in Czech: menus, settings, setup, messages, permission prompts and Shortcuts. It follows your Mac's language, so Hlas switches to Czech if Czech comes before English in your language list. To choose the language for Hlas alone, go to System Settings › General › Language &amp;amp; Region › Applications. The "Me" and "Speaker 1" labels in meeting transcripts and the license texts stay in English.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Setup&lt;/strong&gt; — On a Mac set to Czech, new users now start with Czech as the dictation language instead of English. If you already use Hlas, your dictation language stays as it is.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;History&lt;/strong&gt; — Dictation lengths use your Mac's number format.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Upgrading from 1.11.2 or earlier? Hlas switched to Developer ID signing in 1.12.0. You may need to grant permissions again. See the &lt;a href="https://github.com/davidbudac/hlas-releases/releases/tag/v1.12.0"&gt;1.12.0 upgrade instructions&lt;/a&gt;.&lt;/p&gt;</description>
+            <sparkle:version>40</sparkle:version>
+            <sparkle:shortVersionString>1.14.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/davidbudac/hlas-releases/releases/download/v1.14.0/Hlas.dmg" type="application/octet-stream" sparkle:edSignature="3X9opDuP9reJZjvD/0kBlGQl3yuz5gUh34oNHg4sZ0Y9b1jLdkBnQ6BCBxzQMbPRvAfw8XZsekmIkVg8fHJ+Bw==" length="30494954" />
+        </item>
+        <item>
             <title>Version 1.13.0</title>
             <pubDate>Fri, 01 Jan 2027 12:51:19 +0000</pubDate>
             <description>&lt;ul&gt;
